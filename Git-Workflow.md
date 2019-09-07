@@ -13,3 +13,5 @@ To use your branch:
 * Leave the base branch as master and compare your branch to it using the drop-down boxes.
 * Add the other team members as reviewers from the reviewers section on the right side of the page.
 * Leave a comment describing your work, and click _Create pull request_
+
+Additionally, you can edit documents directly from Github. Switch to your branch using the drop-down box, edit or add documents, commit, and create a pull request using the GUI.
