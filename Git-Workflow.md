@@ -11,4 +11,5 @@ To use your branch:
 * Push the changes to your branch using `git push origin <your branch name>`, for example, `git push origin dillon`.
 * Open a pull request by clicking _New pull request_ on the upper left of the page.
 * Leave the base branch as master and compare your branch to it using the drop-down boxes.
+* Add the other team members as reviewers from the reviewers section on the right side of the page.
 * Leave a comment describing your work, and click _Create pull request_
