@@ -15,3 +15,13 @@ To use your branch:
 * Leave a comment describing your work, and click _Create pull request_
 
 Additionally, you can edit documents directly from Github. Switch to your branch using the drop-down box, edit or add documents, commit, and create a pull request using the GUI.
+
+EDIT:
+
+Be aware that you'll need to keep your local user branch up-to-date with the changes merged to master. To do this:
+* `git checkout master` _Checkout the master branch locally._
+* `git pull` _Pull the current state of master from the remote master._
+* `git checkout <user branch>` _Checkout your user branch locally._
+* `git merge master` _Merge the current state of master to your user branch._
+
+This will update your user branch with the most recent changes from master.
